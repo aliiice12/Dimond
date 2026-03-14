@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dimond", "Dimond\Dimond.csproj", "{033FF33E-0C50-4F9D-8248-FC3D0D781716}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{033FF33E-0C50-4F9D-8248-FC3D0D781716}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{033FF33E-0C50-4F9D-8248-FC3D0D781716}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{033FF33E-0C50-4F9D-8248-FC3D0D781716}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{033FF33E-0C50-4F9D-8248-FC3D0D781716}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {362D3527-79B5-40CF-8E8C-0096B6E11ACD}
+	EndGlobalSection
+EndGlobal
